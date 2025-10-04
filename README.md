@@ -51,12 +51,6 @@ Passionate about ensuring software quality through both **manual** and **automat
 
 ---
 
-## 📊 GitHub Stats
-![Raghad's GitHub stats](https://github-readme-stats.vercel.app/api?username=Raghoood96&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Raghoood96&layout=compact&theme=radical)
-
----
-
 ## 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/raghad-ebido-1171) 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)]
